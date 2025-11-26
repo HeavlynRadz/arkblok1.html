@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>pierwszy arkusz </title>
+<style>
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+
+  .layout {
+    border: 2px solid black;
+    width: 500px; 
+  }
+
+  .header, .footer {
+    text-align: center;
+    padding: 10px;
+    font-weight: bold;
+    border-bottom: 2px solid black;
+  }
+
+  .footer {
+    border-top: 2px solid black;
+    border-bottom: 0;
+  }
+
+  .container {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 10px;
+  }
+
+  .left, .center, .right {
+    border: 2px solid black;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .left, .right {
+    width: 120px;
+    height: 220px;
+  }
+
+  .center {
+    width: 200px; 
+    height: 220px;
+  }
+</style>
+</head>
+<body>
+  <a href="javascript:window.history.back();">Back</a>
+
+<div class="layout">
+
+  <div class="header">Blok nagłówkowy</div>
+
+  <div class="container">
+    <div class="left">Blok sekcji lewej</div>
+    <div class="center">Blok sekcji środkowej</div>
+    <div class="right">Blok sekcji prawej</div>
+  </div>
+
+  <div class="footer">Blok stopki</div>
+
+</div>
+
+</body>
+</html>
